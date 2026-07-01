@@ -1,0 +1,11 @@
+<h2>One-Way Binding</h2>
+
+<p>Number 1: </p>
+<input type="number" (keyup)="getNumber1($event)">
+
+<p>Number 2: </p>
+<input type="number" (keyup)="getNumber2($event)">
+
+<button (click)="operate()">Sum</button>
+
+<p>Result is: {{sum}}</p>

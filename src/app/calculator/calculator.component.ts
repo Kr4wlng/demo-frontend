@@ -1,0 +1,27 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-calculator',
+  imports: [],
+  templateUrl: './calculator.component.html',
+  styleUrl: './calculator.component.css',
+})
+export class CalculatorComponent {
+
+  number1: number = 0;
+  number2: number = 0;
+  sum: number = 0;
+
+  getNumber1(e: any){
+    this.number1 = +e.target.value;
+  }
+
+  getNumber2(e: any){
+    this.number2 = +e.target.value;
+  }
+
+  operate(){
+    this.sum = this.number1 + this.number2;
+  }
+
+}
