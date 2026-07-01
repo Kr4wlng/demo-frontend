@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-calculator',
-  imports: [],
+  imports: [FormsModule],
   templateUrl: './calculator.component.html',
   styleUrl: './calculator.component.css',
 })
@@ -12,13 +13,13 @@ export class CalculatorComponent {
   number2: number = 0;
   sum: number = 0;
 
-  getNumber1(e: any){
+  /* getNumber1(e: any){
     this.number1 = +e.target.value;
   }
 
   getNumber2(e: any){
     this.number2 = +e.target.value;
-  }
+  } */
 
   operate(){
     this.sum = this.number1 + this.number2;
