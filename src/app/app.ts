@@ -11,4 +11,10 @@ import { CalculatorComponent } from './calculator/calculator.component';
 })
 export class App {
   title = "coders";
+  appMessage = "TITLE FROM APP COMPONENT"
+  sum: number = 0;
+
+  getSum(e: number){
+    this.sum = e;
+  }
 }

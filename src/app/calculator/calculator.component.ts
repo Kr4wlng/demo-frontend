@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Input, input, Output } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 
 @Component({
@@ -13,6 +13,12 @@ export class CalculatorComponent {
   number2: number = 0;
   sum: number = 0;
 
+  @Input()
+  message: string = "TITLE FROM CALCULATOR COMPONENT";
+
+  @Output()
+  emitter: EventEmitter<number> = new EventEmitter<number>();
+
   /* getNumber1(e: any){
     this.number1 = +e.target.value;
   }
@@ -23,6 +29,7 @@ export class CalculatorComponent {
 
   operate(){
     this.sum = this.number1 + this.number2;
+    this.emitter.emit(this.sum);
   }
 
 }
